@@ -18,9 +18,10 @@ export default defineConfig({
     browserName: 'chromium',
     headless: false,
     screenshot: 'on',
-    trace: 'retain-on-failure',
+    trace: 'on',
     //browserName: 'firefox',
   },
+  
 
 
 });

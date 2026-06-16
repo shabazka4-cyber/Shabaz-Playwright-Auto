@@ -1,7 +1,7 @@
 const {test, expect}= require('@playwright/test');
 
 
-test.only('Browser Context PlayWrite test', async({browser}) =>
+test('Browser Context PlayWrite test', async({browser}) =>
 {
 
 
@@ -27,8 +27,8 @@ await username.fill("rahulshettyacademy");
 await password.fill("");
 await password.fill("Learning@830$3mK2");
 await signIN.click();
-// console.log(await cardTitels.nth(0).textContent());
-// console.log(await cardTitels.first().textContent());
+console.log(await cardTitels.nth(0).textContent());
+console.log(await cardTitels.first().textContent());
 console.log(await cardTitels.allTextContents());
 const allTitles = await cardTitels.allTextContents();
 console.log(allTitles);
